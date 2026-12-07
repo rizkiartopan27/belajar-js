@@ -41,6 +41,13 @@
       font-size: 20px;
     }
 
+    .harga {
+      display: block;
+      margin-top: 6px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
     .tombol {
       background-color: var(--hijau);
       color: var(--teks);
@@ -51,6 +58,11 @@
       margin: 24px 0;
       cursor: pointer;
     }
+
+    .tombol:focus-visible {
+      outline: 3px solid var(--teks);
+      outline-offset: 3px;
+    }
   </style>
 </head>
 <body>
@@ -60,16 +72,34 @@
   </header>
 
   <h2>Produk Kami</h2>
-  <div class="kartu">Hijab Pashimina</div>
-  <div class="kartu">Hijab Segi Empat</div>
-  <div class="kartu">Hijab Instan/Bergo</div>
-  <div class="kartu">Hijab Khimar/Syar'i</div>
-  <div class="kartu">Hijab Sport</div>
+  <div id="daftarProduk"></div>
 
   <button class="tombol" id="tombolPesan">Pesan Sekarang</button>
   <p id="pesan"></p>
 
   <script>
+    // Data produk. Untuk menambah produk, cukup tambah satu baris di sini.
+    // Harga di bawah ini hanya contoh, ganti dengan harga asli.
+    const daftarProduk = [
+      { nama: "Hijab Pashimina", harga: 45000 },
+      { nama: "Hijab Segi Empat", harga: 35000 },
+      { nama: "Hijab Instan/Bergo", harga: 40000 },
+      { nama: "Hijab Khimar/Syar'i", harga: 60000 },
+      { nama: "Hijab Sport", harga: 50000 }
+    ];
+
+    const wadah = document.getElementById("daftarProduk");
+
+    daftarProduk.forEach(function (item) {
+      wadah.innerHTML += `
+        <div class="kartu">
+          ${item.nama}
+          <span class="harga">Rp${item.harga.toLocaleString("id-ID")}</span>
+        </div>
+      `;
+    });
+
+    // Tombol pesan
     const tombol = document.getElementById("tombolPesan");
     const pesan = document.getElementById("pesan");
 
