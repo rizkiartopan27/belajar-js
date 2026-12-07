@@ -49,6 +49,7 @@
       padding: 12px 28px;
       font-size: 16px;
       margin: 24px 0;
+      cursor: pointer;
     }
   </style>
 </head>
@@ -58,13 +59,24 @@
     <p>Ini halaman web pertama saya.</p>
   </header>
 
-<h2>Produk Kami</h2>
-<div class="kartu">Hijab Pashimina</div>
-<div class="kartu">Hijab Segi Empat</div>
-<div class="kartu">Hijab Instan/Bergo</div>
-<div class="kartu">Hijab Khimar/Syar'i</div>
-<div class="kartu">Hijab Sport</div>
+  <h2>Produk Kami</h2>
+  <div class="kartu">Hijab Pashimina</div>
+  <div class="kartu">Hijab Segi Empat</div>
+  <div class="kartu">Hijab Instan/Bergo</div>
+  <div class="kartu">Hijab Khimar/Syar'i</div>
+  <div class="kartu">Hijab Sport</div>
 
-  <button class="tombol">Pesan Sekarang</button>
+  <button class="tombol" id="tombolPesan">Pesan Sekarang</button>
+  <p id="pesan"></p>
+
+  <script>
+    const tombol = document.getElementById("tombolPesan");
+    const pesan = document.getElementById("pesan");
+
+    tombol.addEventListener("click", function () {
+      pesan.textContent = "Terima kasih! Pesananmu akan segera diproses.";
+      pesan.style.color = "#3f6212";
+    });
+  </script>
 </body>
 </html>
