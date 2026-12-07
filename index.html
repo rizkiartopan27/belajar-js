@@ -2,31 +2,69 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Shaiza By.Phi</title>
-</head> <style>
-  body {
-    font-family: Arial, sans-serif;
-    background-color: #fdf2f8;
-    text-align: center;
-    margin: 40px;
-  }
-  h1 {
-    color: #FDB1C8;
-  }
-  li {
-    font-size: 20px;
-    margin: 8px 0;
-  }
-</style>
+  <style>
+    :root {
+      --pink: #FDB1C8;
+      --pink-tua: #DE8FA8;
+      --hijau: #C3DF80;
+      --putih: #FFFFFF;
+      --krem: #FAF7F0;
+      --teks: #1f2937;
+    }
 
+    body {
+      font-family: Arial, sans-serif;
+      background-color: var(--krem);
+      color: var(--teks);
+      text-align: center;
+      margin: 0;
+    }
+
+    header {
+      background-color: var(--pink);
+      padding: 40px 20px;
+    }
+
+    h2 {
+      color: var(--pink-tua);
+    }
+
+    .kartu {
+      background-color: var(--putih);
+      border: 2px solid var(--pink-tua);
+      border-radius: 12px;
+      padding: 16px;
+      margin: 12px auto;
+      max-width: 300px;
+      font-size: 20px;
+    }
+
+    .tombol {
+      background-color: var(--hijau);
+      color: var(--teks);
+      border: none;
+      border-radius: 20px;
+      padding: 12px 28px;
+      font-size: 16px;
+      margin: 24px 0;
+    }
+  </style>
+</head>
 <body>
+  <header>
     <h1>Halo, Shaiza</h1>
     <p>Ini halaman web pertama saya.</p>
-    <h2>Produk Kami</h2>
-    <ul>
-        <li>Pashimina</li>
-        <li>Segi Empat</li>
-        <li>Bergo</li>
-    </ul>
+  </header>
+
+<h2>Produk Kami</h2>
+<div class="kartu">Hijab Pashimina</div>
+<div class="kartu">Hijab Segi Empat</div>
+<div class="kartu">Hijab Instan/Bergo</div>
+<div class="kartu">Hijab Khimar/Syar'i</div>
+<div class="kartu">Hijab Sport</div>
+
+  <button class="tombol">Pesan Sekarang</button>
 </body>
 </html>
